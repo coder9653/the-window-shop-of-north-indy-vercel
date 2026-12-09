@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://the-window-shop-of-north-indy.vercel.app/sitemap.xml
